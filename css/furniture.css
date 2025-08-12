@@ -1,0 +1,61 @@
+.page-header {
+    background-image: url('../images/about.jpg');
+    background-size: cover;
+    background-position: center;
+}
+/* Scroll to Top Button */
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+    font-size: 25px;
+    background-color: #7A85C1;
+    color: white;
+    text-decoration: none;
+    /* padding: 20px; */
+    border-radius: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+}
+
+#topBtn:hover {
+    background-color: #7A85C1;
+}
+
+/* Smooth scroll effect */
+html {
+    scroll-behavior: smooth;
+}
+.section-title {
+    font-weight: bold;
+    color: #0d6efd; /* Bootstrap primary color */
+}
+
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-card .card-body {
+    background-color: #fff;
+}
+
+.product-card .btn {
+    border-radius: 20px;
+}
